@@ -1,11 +1,16 @@
 ## **어떤일을 하는가(번역)**
-insert contents of what working of client
+* drive the car and make this car's location
+* make difference GUI each client
 
 ## **RECEIVE**
-insert contents of what receive by server
+car_location  
+car_speed, car_direction  
+car_number(client_number)  
 
 ## **SEND**
-insert contents of what send to server
+car_location  
+car_speed, car_direction  
+car_number(client_number)  
 
 ## **REQUIRE FUNCTION OR CLASS**
 insert contents of function
