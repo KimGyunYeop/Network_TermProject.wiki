@@ -1,4 +1,4 @@
-## **어떤일을 하는가(번역)**
+## **What does this do?**
 * receive to car information by each client
 * send within 100m car information (because There can't be an accident with a car that's more than 100 meters) to client because if send all information is too heavy
 * drive server car
