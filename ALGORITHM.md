@@ -3,6 +3,6 @@
 
 2.
     * if this red range overlap to other car's red range, than program make a car to use the brakes and make client can't press other key.  
-    * if this red range overlap to wall location, than same action   
+    * if this red range overlap to wall location, than same action but in this case, the redRange are relaxed.
 
 3. after apply the brakes, red ranges are not overlap than make user can press any button
