@@ -1,7 +1,7 @@
 ## **INSTANCE**
 int car_number;  
 double speed;//0~60  
-double car_direction;//0~360  
+double car_direction; //0~360  
 double car_width, car_length;  
 double car_location_x,car_location_y;  
 
