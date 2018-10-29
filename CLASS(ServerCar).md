@@ -4,4 +4,5 @@
 same to CLASS(Car)
 
 ## **FUNCTION**
-They move the same path repeatedly.
+They move the same path repeatedly.  
+OR make randomly turn each corner
