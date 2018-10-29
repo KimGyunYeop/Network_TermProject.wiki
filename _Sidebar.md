@@ -1,3 +1,3 @@
 **information**
 * [Team Information](https://github.com/KimGyunYop/Network_TermProject/wiki/TEAM-INFO.)
-* [What we made](WHAT WE MADE)
+* [Program Information](https://github.com/KimGyunYop/Network_TermProject/wiki/PROGRAM-INFO.)
