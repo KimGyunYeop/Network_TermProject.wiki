@@ -7,4 +7,6 @@
 ## **FUNCTION**
 * if client press up button than car speed is up
 * if client press down button than car speed is down
+* if client press left or right button than car can turn direction
+* always change car location by car direction and speed
 * always prevent accident use CLASS(Prevent)'s function
