@@ -7,5 +7,5 @@ insert contents of what receive by client
 ## **SEND**
 insert contents of what send to client
 
-## **REQUIRE FUNCTION**
+## **REQUIRE FUNCTION OR CLASS**
 insert contents of function
