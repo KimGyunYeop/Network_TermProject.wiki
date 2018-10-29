@@ -1,4 +1,4 @@
-## **어떤일을 하는가(번역)**
+## **What does this do?**
 * drive the car and make this car's location
 * make difference GUI each client
 
