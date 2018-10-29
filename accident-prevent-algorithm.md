@@ -1,0 +1,1 @@
+insert accident prevent algorithm
