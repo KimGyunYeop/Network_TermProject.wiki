@@ -5,11 +5,12 @@
 ## **RECEIVE**
 car_location  
 car_speed, car_direction  
+car_redRange
 car_number(client_number)  
 
 ## **SEND**
 car_location  
-car_speed, car_direction  
+car_redRange
 car_number(client_number)  
 
 ## **REQUIRE FUNCTION OR CLASS**
