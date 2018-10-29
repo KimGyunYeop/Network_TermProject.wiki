@@ -3,7 +3,7 @@ int car_location_x, car_location_y;
 int car_speed;  
 int car_direction;
 int[4] redRange;  
-int[][4] other_car_redRange;  
+int[][4] other_car_redRange//receive by server;  
 
 ## **FUNCTION**
 * make car's redRange and return to other class
