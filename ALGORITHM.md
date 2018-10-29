@@ -8,3 +8,4 @@
 3. after apply the brakes, red ranges are not overlap than make user can press any button
 
 ## PREDICT CAR LOCATION ALGORITHM
+차의 제동거리를 구하고, 그 제동거리를 넘어섯을때의 차의 위치와 그 주변 즉 차의 속도에 +-5라던지 차의 방향의 +-10이라던지의 차의 위치를 계산함 이때 차의 사이즈도 감안해서 위치 계산
