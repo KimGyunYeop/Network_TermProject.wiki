@@ -1,5 +1,12 @@
+### maybe this class divided many sub class
+
 ## **INSTANCE**
-insert instance
+each car's information
+map information
+start menu
 
 ## **FUNCTION**
-insert function
+print start menu
+print map
+print each car's location and size in map
+if change car location. than always change each car's location by thread.
