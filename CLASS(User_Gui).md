@@ -1,7 +1,7 @@
 ### maybe this class divided many sub class
 
 ## **INSTANCE**
-each car's information  
+each car's information//receive by server  
 map information  
 start menu  
 
