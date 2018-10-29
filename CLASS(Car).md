@@ -1,9 +1,9 @@
 ## **INSTANCE**
-`int car_number;`  
-`double speed;`  
-`double car_direction;//0~360`  
-`double car_width, car_length;`  
-`double car_location_x,car_location_y;`  
+int car_number;  
+double speed;  
+double car_direction;//0~360  
+double car_width, car_length;  
+double car_location_x,car_location_y;  
 
 ## **FUNCTION**
 * if client press up button than car speed is up
