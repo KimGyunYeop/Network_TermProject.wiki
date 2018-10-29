@@ -7,4 +7,4 @@
 **How To Make**
 * [Server](https://github.com/KimGyunYop/Network_TermProject/wiki/SERVER)
 * [Client](https://github.com/KimGyunYop/Network_TermProject/wiki/CLIENT)
-* [Algorithm](https://github.com/KimGyunYop/Network_TermProject/wiki/CAR-ACCIDENT-ALGORITHM)
+* [Algorithm](https://github.com/KimGyunYop/Network_TermProject/wiki/ALGORITHM)
