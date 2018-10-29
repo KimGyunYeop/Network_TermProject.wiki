@@ -1,5 +1,6 @@
 ## **INSTANCE**
-insert instance
+int[] wall_location;  
+int[] corner_location;
+img map_image;
 
 ## **FUNCTION**
-insert function
