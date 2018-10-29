@@ -1,5 +1,5 @@
 ## ACCIDENT PREVENT ALGORITHM
-first, make red range of car's location of after x Second (x는 차의 제동거리를 감안하여 계산함) and take into account the error(like speed +-5 or direction +-10)  
+1. make red range of car's location of after x Second (x는 차의 제동거리를 감안하여 계산함) and take into account the error(like speed +-5 or direction +-10)  
 
 second_1, if this red range overlap to other car's red range, than program make a car to use the brakes and can't press other key.  
 second_2, if this red range overlap to wall location, than same action   
