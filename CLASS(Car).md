@@ -2,7 +2,7 @@
 `int car_number;`
 
 `double speed;`
-<n>
+
 `double car_width, car_length;`
 
 `double car_location_x,car_location_y;`
