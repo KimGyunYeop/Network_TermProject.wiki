@@ -1,5 +1,13 @@
 ## **INSTANCE**
-insert instance
+int car_number;
+
+double speed;
+
+double car_width, car_length;
+
+double car_location_x,car_location_y;
 
 ## **FUNCTION**
-insert function
+* if client press up button than car speed is up
+* if client press down button than car speed is down
+* always a
