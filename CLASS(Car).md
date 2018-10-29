@@ -10,3 +10,4 @@
 * if client press left or right button than car can turn direction
 * always change car location by car direction and speed
 * always prevent accident use CLASS(Prevent)'s function
+* return now car's information to other class
