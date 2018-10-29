@@ -1,7 +1,7 @@
 ### This class is extends by CLASS(Car)
 
 ## **INSTANCE**
-insert instance
+same to CLASS(Car)
 
 ## **FUNCTION**
-insert function
+They move the same path repeatedly.
