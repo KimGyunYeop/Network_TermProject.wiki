@@ -3,6 +3,8 @@ Simulation game of prevent car accident
 
 Very easy game! Client has only aiming at the **"goal point"** in map. The fastest is winner.  
 
+![main](https://user-images.githubusercontent.com/44078732/47738354-50a5c580-dcb6-11e8-946d-f1d969c29fb0.gif)
+
 But there are many "constraints".  
 
 ***
