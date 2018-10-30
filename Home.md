@@ -1,5 +1,10 @@
 # Welcome!
-hello  
-asdfads
+최근 변경 사항 : 한글로 된 것 영어로 수정 , 이미지 하나 추가 , 문법 약간 수정 ( 자세한 내용은 Edit Message를 참고 ) - 10/30 1:39
 
-adsf
+공통 규칙 : ( 수정한 내용 ) 날짜와 시간
+
+         ex ) 내가 영어 문법에 대해 수정을 했다.
+              Syntax 10/30/1:39 을 Edit Message에 입력후 Save Page를 하도록 한다.
+
+<hr/>
+
