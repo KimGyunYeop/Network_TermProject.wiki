@@ -19,3 +19,7 @@ But there are many "constraints".
 2. About client  
 - Each client car can only see a __partial map__ nearby itself, not to entire map.  
 - Each client car can be speed controlled.  
+
+
+
+So you want to win, you should go to the goal point in real-time grasp of the **situation around you**.
