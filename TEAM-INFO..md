@@ -8,8 +8,9 @@
 * **Kim Yu Jin**201435594
 
 ## ROLES OF EACH MEMBER
-|Kim Gyun Yop|prevent Algorithm ,Socket programming|
+|NAME|ROLES|
 |:------------:|:-----------------------------|
+|Kim Gyun Yop|prevent Algorithm ,Socket programming|
 |Choi Hyun Ji|GUI DESIGN , car programming|
 |Lee You Jeong|GUI DESIGN, CLASS programming|
 |Go Gwang Cheon|Thread programming|
