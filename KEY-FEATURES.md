@@ -2,8 +2,8 @@
 >Server manage location of cars, and each car expect accident and prevent(stop).  
 - If an accident will be happened, it stops. So an accident never happens.  
 
-It is good for **reduce car accident**!
-And **this is why we call it simulation game of prevent accident.**   
+_It is good for **reduce car accident**!_
+_And **this is why we call it simulation game of prevent accident.**_   
 
 
 ### Second  
