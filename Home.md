@@ -8,9 +8,7 @@
 
 
 <hr>
-ex)내가 영어 문법에 대해 수정을 했다.  
-
-
-Syntax 10/30/1:39 을 Edit Message에 입력후 Save Page를 하도록 한다.  
+만약 내가 내용을 추가했다면 edit message에 자신이 어떤 내용을 추가했는지 간략하게 써주세요  
+ex) incetance에 car_size 추가 or 문법수정 or 형식 수정
 <hr/>
 
