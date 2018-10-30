@@ -19,5 +19,7 @@
 |Kim Yu Jin|GUI , ServerCar implement|
 
 ## HISTORY OF PROJECT
-
+|DATE|ACTIVE|
+|:-----:|:----------------|
+|10/28|Start making the proposal wiki|
 
