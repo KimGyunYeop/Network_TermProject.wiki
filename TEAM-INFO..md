@@ -18,5 +18,6 @@
 |Go Gwang Cheon|Thread programming|
 |Kim Yu Jin|GUI , ServerCar implement|
 
+## HISTORY OF PROJECT
 
 
