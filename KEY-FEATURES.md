@@ -3,4 +3,4 @@
 - -> we can expect and prevent accident!
 <hr/>
 
-<img width="1000" height="1000" src="https://cdn.pixabay.com/photo/2014/07/01/12/35/taxi-cab-381233__480.jpg"> </img>
+<img width="500" height="500" src="https://cdn.pixabay.com/photo/2014/07/01/12/35/taxi-cab-381233__480.jpg"> </img>
