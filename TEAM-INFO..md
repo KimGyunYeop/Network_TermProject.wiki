@@ -8,3 +8,12 @@
 * **Kim Yu Jin**201435594
 
 ## ROLES OF EACH MEMBER
+* **Kinm Gyun Yop** 💯 Car object implement  
+* **Choi Hyun Ji** 💯 GUI DESIGN  
+* **Lee Yu Jeon** 💯 GUI DESIGN  
+* **Go Gwang Cheon** 💯 Car object implement  
+* **Kim Yu Jin** 💯 GUI , Car object implement  
+
+
+
+
