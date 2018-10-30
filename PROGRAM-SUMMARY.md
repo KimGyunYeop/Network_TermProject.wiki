@@ -9,4 +9,4 @@ Many people are afraid of an accident and want to avoid it. But sometimes there 
 So we made
 
 
-**"Simulation game of prevent car accident"**
+**Simulation game of "prevent" car accident**
