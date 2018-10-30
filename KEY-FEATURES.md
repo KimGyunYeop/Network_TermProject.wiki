@@ -1,6 +1,6 @@
 > Server manage location of cars, and each car expect accident.
 
-- -> we can expect and prevent accident!
+- we can expect and prevent accident!
 <hr/>
 
 <img width="800" height="500" src="https://cdn.pixabay.com/photo/2014/07/01/12/35/taxi-cab-381233__480.jpg"> </img>
