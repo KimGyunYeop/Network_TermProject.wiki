@@ -21,5 +21,7 @@
 ## HISTORY OF PROJECT
 |DATE|ACTIVE|
 |:-----:|:----------------|
-|10/28|Start making the proposal wiki|
+|10/08|Select Theme, Start making 1st proposal|
+|10/11|1st presentation(persenter: **GO Gwang Cheon**)| 
+|10/28|Start making the 2nd proposal wiki|
 
