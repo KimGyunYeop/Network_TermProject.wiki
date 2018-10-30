@@ -3,7 +3,7 @@
 
 아래의 사이트에 있는 규칙으로 글을 써야함  
 <https://gist.github.com/ihoneymon/652be052a0727ad59601>
-<https://github.com/biospin/BigBio/blob/master/reference/%EB%A7%88%ED%81%AC%EB%8B%A4%EC%9A%B4.md>
+<https://github.com/biospin/BigBio/blob/master/reference/%EB%A7%88%ED%81%AC%EB%8B%A4%EC%9A%B4.md>  
 공통 수정 규칙 :  
 >수정할때 페이지 아래쪽에 있는 Edit message부분에 자신이 무엇을 수정했는지 **한글로** 써주세요
 
