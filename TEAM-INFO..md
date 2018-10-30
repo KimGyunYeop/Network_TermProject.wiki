@@ -1,7 +1,4 @@
-||
-|:-----------|
-|**CONTENTS**
-  * [TEAM NAME](#TEAM NAME)|
+
 ## TEAM NAME
 
 ## MEMBER INFO.
