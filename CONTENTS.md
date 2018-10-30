@@ -8,8 +8,8 @@ But there are many "constraints".
 ***
 
 1. We have **Two car**.  
-* _Server car_ : It is operated by server. It acts like an obstacle, it keeps moving only in a fixed part.  
-* _Client car_ : It is operated by client. It acts like an obstacle, too. But the movement is free and can be a winner.  
+* ___Server car___ : It is operated by server. It acts like an obstacle, it keeps moving only in a fixed part.  
+* ___Client car___ : It is operated by client. It acts like an obstacle, too. But the movement is free and can be a winner.  
 
 
 If car expect that it **accident with other car, "it should stop"**  
@@ -17,5 +17,5 @@ If car expect that it **accident with other car, "it should stop"**
 
 
 2. About client  
--Each client car can only see a partial map nearby itself, not to entire map.  
--Each client car can be speed controlled.  
+- Each client car can only see a __partial map__ nearby itself, not to entire map.  
+- Each client car can be speed controlled.  
