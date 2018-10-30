@@ -6,5 +6,4 @@
 Many people are afraid of an accident and want to avoid it. But sometimes there is an accident that can not be avoided.  
 
 
-So we made  
-### **"Simulation game of prevent car accident"**
+So we made ### **"Simulation game of prevent car accident"**
