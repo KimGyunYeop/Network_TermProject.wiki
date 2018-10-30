@@ -10,14 +10,14 @@ _And **this is why we call it simulation game of prevent accident.**_
 >client can control speed.  
 
 
-It makes sense of reality.  
+- It makes sense of reality.  
 
 
 ### Third  
 >The client receives partial maps or information, not whole.  
 
 
-There is no memory burden on the client, and ot gives a sense of reality because the field of view is limited.  
+- There is no memory burden on the client, and it gives a sense of reality because the field of view is limited.  
 
 
 ### Fourth  
