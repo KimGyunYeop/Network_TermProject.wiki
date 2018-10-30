@@ -7,5 +7,5 @@ int[][4] other_car_redRange//receive by server;
 
 ## **FUNCTION**
 * make car's redRange and return to other class
-* always check my car's redRange and other car's redRanges overlap used thread
-* if car ranges are overlap than apply the brake
+* always check my car's redRange and other car's redRanges overlap Using Thread
+* if car ranges are overlapped than use the brake function
