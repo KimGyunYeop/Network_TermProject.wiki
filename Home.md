@@ -1,6 +1,6 @@
 # Welcome!
-![]()
-<img width="800" height="500" src="C:\Users\GyunYop\Desktop\ezgif.com-video-to-gif.gif">
+![ezgif com-video-to-gif](https://user-images.githubusercontent.com/44080708/47724442-0ca4c780-dc9a-11e8-9078-5c82eb7471d9.gif)
+
 최근 변경 사항 : 한글로 된 것 영어로 수정 , 이미지 하나 추가 , 문법 약간 수정 ( 자세한 내용은 Edit Message를 참고 ) - 10/30 1:39
 
 아래의 사이트에 있는 규칙으로 글을 써야함  
