@@ -5,7 +5,7 @@
 ## **RECEIVE**
 car_location  
 car_speed, car_direction  
-car_redRange  
+car_redRange(location of center, length of bottom, height, length of top)  
 car_number(client_number)  
 
 ex)  
