@@ -1,10 +1,6 @@
 # Welcome to Car Accident Prevent Game!
 ![표지](https://user-images.githubusercontent.com/44080708/47735375-bd699180-dcaf-11e8-9f6b-53e921ecf6e6.png)
 
-# in our game
-![가상 게임 이미지](https://user-images.githubusercontent.com/44080708/47724442-0ca4c780-dc9a-11e8-9078-5c82eb7471d9.gif)
-> ###### 게임 설명 이미지  
-
 
 최근 변경 사항 : 한글로 된 것 영어로 수정 , 이미지 하나 추가 , 문법 약간 수정 ( 자세한 내용은 Edit Message를 참고 ) - 10/30 1:39
 
