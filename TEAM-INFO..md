@@ -1,11 +1,13 @@
 ## TEAM NAME
 
 ## MEMBER INFO.
-* **Kim Gyun Yop**201735810
-* **Choi Hyun Ji**20173589
-* **Lee You Jeong**201735864
-* **Go Gwang Cheon**201433674
-* **Kim Yu Jin**201435594
+|ID|NAME|E-mail address|
+|:---------:|:------------:|:------------------------------|
+|201735810|**Kim Gyun Yop**|gyop0817@naver.com|
+|201735893|**Choi Hyun Ji**|ckatodmlrna@gachon.ac.kr|
+|201735864|**Lee You Jeong**|ujeon9@naver.com|
+|201433674|**Go Gwang Cheon**|thousand419@naver.com|
+|201435594|**Kim Yu Jin**|j48648692@naver.com|
 
 ## ROLES OF EACH MEMBER
 |NAME|ROLES|
