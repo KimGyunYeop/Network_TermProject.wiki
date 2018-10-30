@@ -1,1 +1,20 @@
-insert the contents
+Simulation game of prevent car accident  
+-------------
+
+Very easy game! Client has only aiming at the **"goal point"** in map. The fastest is winner.  
+
+But there are many "constraints".  
+
+***
+
+###1. We have **Two car**.  
+* **Server car** : It is operated by server. It acts like an obstacle, it keeps moving only in a fixed part.  
+* **Client car** : It is operated by client. It acts like an obstacle, too. But the movement is free and can be a winner.  
+
+
+If car expect that it accident with other car, it should stop(If you try to force it, the server will block it).  
+
+
+###2. About client  
+*Each client car can only see a partial map nearby itself, not to entire map.  
+*Each client car can be speed controlled.  
