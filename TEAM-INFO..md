@@ -8,7 +8,16 @@
 * **Kim Yu Jin**201435594
 
 ## ROLES OF EACH MEMBER
-* **Kinm Gyun Yop** 💯 Car object implement  
+|Kim Gyun Yop|prevent Algorithm ,Socket programming|
+|:------------:|:-----------------------------|
+|Choi Hyun Ji|GUI DESIGN , car programming|
+|:------------:|:-----------------------------|
+|Lee You Jeong|GUI DESIGN, CLASS programming|
+|:------------:|:-----------------------------|
+|Go Gwang Cheon|Thread programming|
+|:------------:|:-----------------------------|
+|Kim Yu Jin|GUI , ServerCar implement|
+* **Kim Gyun Yop** 💯 Car object implement  
 * **Choi Hyun Ji** 💯 GUI DESIGN  
 * **Lee You Jeong** 💯 GUI DESIGN  
 * **Go Gwang Cheon** 💯 Car object implement  
