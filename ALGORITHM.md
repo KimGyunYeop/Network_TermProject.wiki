@@ -1,7 +1,7 @@
 ## PREDICT CAR LOCATION ALGORITHM
 Acquire the breaking distance of the car and 
 calculate the car's position when the car is over the braking distance 
-or difference in speed of surrounding car is +- 5 , +- 10
+or difference in speed of surrounding car is +- 5 , +- 10   
 in these cases , you must consider your car size
 
 ## ACCIDENT PREVENT ALGORITHM
