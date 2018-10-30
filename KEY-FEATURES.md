@@ -3,7 +3,7 @@
 - If an accident will be happened, it stops. So an accident never happens.  
 
 _It is good for **reduce car accident**!_  
-_And **this is why we call it simulation game of prevent accident.**_   
+_And **this is why we call it "simulation game of prevent accident".**_   
 
 
 ### Second  
