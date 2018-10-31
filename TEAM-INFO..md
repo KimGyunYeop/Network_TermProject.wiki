@@ -1,5 +1,4 @@
 
-# TEAM NAME  
 **Power Rangers**
 
 ## MEMBER INFO.
