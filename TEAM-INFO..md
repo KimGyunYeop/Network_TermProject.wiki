@@ -30,7 +30,10 @@
 ## TIMELINE
 |DATE|ACTIVE|
 |:---------:|:----------------------------------------|
+|11/01~11/05|Exercise about socket and Unity|
 |11/02|1st Meeting|
 |11/05|Start coding|
-|11/07|2nd Meeting|
+|11/14|2nd Meeting|
+|12/06|Finish coding|
+|12/06~12/13|Prepare Presentation|
 |12/13|Final Presentation(presenter: **Kim Gyun Yop**)|
