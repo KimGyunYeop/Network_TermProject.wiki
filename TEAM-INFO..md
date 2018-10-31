@@ -31,5 +31,5 @@
 |DATE|ACTIVE|
 |:---------:|:----------------------------------------|
 |11/08|Select Theme, Start making 1st proposal|
-|10/11|1st presentation(presenter: **Go Gwang Cheon**)| 
+|10/11|1st presentation(presenter: **Go Gwang Cheon**)|
 |12/13|Final Presentation(presenter: **Kim Gyun Yop**)|
