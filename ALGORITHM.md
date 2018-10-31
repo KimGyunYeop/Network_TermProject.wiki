@@ -7,9 +7,9 @@
 1. make red range of car's location of after x Second (x is calculated considering breaking distance) and take into account the error(like speed +-5 or direction +-10)  
 
 2.  
-![ezgif com-video-to-gif 2](https://user-images.githubusercontent.com/44078732/47772586-7a003900-dd2a-11e8-8916-7ef9291690c0.gif)  
     * if this red range overlap to other car's red range, than program make a car to use the brakes and make client can't press other key.  
-    * if this red range overlap to wall location, than same action but in this case, the redRange are relaxed.
+    * if this red range overlap to wall location, than same action but in this case, the redRange are relaxed.  
+![ezgif com-video-to-gif 2](https://user-images.githubusercontent.com/44078732/47772586-7a003900-dd2a-11e8-8916-7ef9291690c0.gif)  
 
 3. after apply the brakes, red ranges are not overlap than make user can press any button
 
