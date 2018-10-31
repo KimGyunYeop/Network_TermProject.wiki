@@ -15,7 +15,7 @@ But there are many "constraints".
 * ___Client car___ : It is operated by client. It acts like an obstacle, too. But the movement is free and can be a winner.  
 
 
-_If car expect that it **accident with other car, "it should stop"**_  
+_If car expect that it **accident with other car, "it must stop"**_  
 _(If you try to force it, the server will **block it**)._  
 
 
