@@ -23,7 +23,7 @@
 |DATE|ACTIVE|
 |:-----:|:----------------|
 |10/08|Select Theme, Start making 1st proposal|
-|10/11|1st presentation(presenter: **Go Gwang Cheon**)|
+|10/11|1st presentation (presenter: **Go Gwang Cheon**)|
 |10/17|TA Meeting|
 |10/28|Start making the 2nd proposal wiki|
 
@@ -36,4 +36,4 @@
 |11/14|2nd Meeting|
 |12/06|Finish coding|
 |12/06~12/13|Prepare Presentation|
-|12/13|Final Presentation(presenter: **Kim Gyun Yop**)|
+|12/13|Final Presentation (presenter: **Kim Gyun Yop**)|
