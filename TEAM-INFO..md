@@ -1,5 +1,5 @@
 
-## TEAM NAME
+## TEAM NAME - Power Rangers
 
 ## MEMBER INFO.
 |ID|NAME|E-mail address|
