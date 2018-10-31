@@ -7,7 +7,7 @@ _And **this is why we call it "simulation game of prevent accident".**_
 
 
 ### Second  
->client can control speed.  
+>Client can control speed.  
 
 
 - It makes sense of reality.  
