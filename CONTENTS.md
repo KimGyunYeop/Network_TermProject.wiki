@@ -1,7 +1,7 @@
 Simulation game of prevent car accident  
 -------------
 
-<p>Very easy game! Client has only aiming at the **"goal point"** in map. The fastest is winner. </p>
+<p>Very easy game! Client has only aiming at the <strong>"goal point"</strong> in map. The fastest is winner. </p>
 
 
 -------------
