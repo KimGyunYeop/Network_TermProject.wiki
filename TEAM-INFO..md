@@ -27,7 +27,7 @@
 |10/17|TA Meeting|
 |10/28|Start making the 2nd proposal wiki|
 
-## TIMELINE.
+## TIMELINE
 |DATE|ACTIVE|
 |:---------:|:----------------------------------------|
 |11/08|Select Theme, Start making 1st proposal|
