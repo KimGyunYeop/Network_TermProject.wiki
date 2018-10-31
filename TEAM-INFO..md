@@ -1,5 +1,5 @@
 
-## TEAM NAME - Power Rangers
+## <font color="gray">T</font><font color="white">EAM</font> <font color="gray">N</font><font color="white">AME - Power Rangers
 
 ## MEMBER INFO.
 |ID|NAME|E-mail address|
