@@ -30,4 +30,7 @@
 ## TIMELINE
 |DATE|ACTIVE|
 |:---------:|:----------------------------------------|
+|11/02|1st Meeting|
+|11/05|Start coding|
+|11/07|2nd Meeting|
 |12/13|Final Presentation(presenter: **Kim Gyun Yop**)|
