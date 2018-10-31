@@ -1,6 +1,3 @@
-
-**Power Rangers**
-
 ## MEMBER INFO.
 |ID|NAME|E-mail address|
 |:---------:|:------------:|:------------------------------|
