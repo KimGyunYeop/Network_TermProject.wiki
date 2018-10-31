@@ -1,10 +1,8 @@
 Simulation game of prevent car accident  
--------------
 
 <p>Very easy game! Client has only aiming at the <strong>"goal point"</strong> in map. The fastest is winner. </p>
 
 
--------------
 
 ![main](https://user-images.githubusercontent.com/44078732/47738354-50a5c580-dcb6-11e8-946d-f1d969c29fb0.gif)
 > ###### game outline image 
