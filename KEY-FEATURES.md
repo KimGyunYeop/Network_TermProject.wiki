@@ -24,5 +24,3 @@ _And **this is why we call it "simulation game of prevent accident".**_
 >It is so fun!  
 
 <hr/>
-
-<img width="800" height="500" src="https://cdn.pixabay.com/photo/2014/07/01/12/35/taxi-cab-381233__480.jpg"> </img>
