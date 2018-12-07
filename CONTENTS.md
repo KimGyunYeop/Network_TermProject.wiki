@@ -36,7 +36,7 @@ PROCESS(How To Use)
 * * *
 
 1. Each users press the **START** if they want to play a game.
-   If user want to know how to play game, press the **HOW TO PLAY**
+   If user want to know how to play game, press the **HOW TO PLAY**.
 
 ![menu](https://user-images.githubusercontent.com/34884287/49658063-74fa7c00-fa84-11e8-804a-d27e362fe1fc.PNG)
 
@@ -45,11 +45,11 @@ PROCESS(How To Use)
 ![full](https://user-images.githubusercontent.com/34884287/49658831-4aa9be00-fa86-11e8-94e3-5c690328dcf6.PNG)
 
 3. When users access to a game, user are given a random start position.
-   Press **W** key to go up
-   Press **A** key to go left
-   Press **S** key to go down
-   Press **D** key to go right
-   Press **space** key to break
+   Press **W** key to go up.
+   Press **A** key to go left.
+   Press **S** key to go down.
+   Press **D** key to go right.
+   Press **space** key to break.
 
 ![start](https://user-images.githubusercontent.com/34884287/49659065-bbe97100-fa86-11e8-821f-91ba0aeb2e19.PNG)
 
