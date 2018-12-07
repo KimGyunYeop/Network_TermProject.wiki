@@ -53,8 +53,10 @@ PROCESS(How To Use)
 4. Users should quickly go to the **END** point.
    User can know the location of END point by looking at the mini-map.
    But, when driving, users car stops if its braking distance overlaps with a wall or another car.
+
 ![stop](https://user-images.githubusercontent.com/34884287/49660389-cf4a0b80-fa89-11e8-9293-b1b3bc7cd759.PNG)
 
 5. When user enter at END point, user can know user's rank.
+
 ![end](https://user-images.githubusercontent.com/34884287/49660580-467f9f80-fa8a-11e8-87b0-75a7459b8276.PNG)
 
