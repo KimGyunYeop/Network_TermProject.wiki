@@ -41,6 +41,7 @@ PROCESS(How To Use)
 ![menu](https://user-images.githubusercontent.com/34884287/49658063-74fa7c00-fa84-11e8-804a-d27e362fe1fc.PNG)
 
 2. If user is **full** (max user=8). user can't access.
+
 ![full](https://user-images.githubusercontent.com/34884287/49658831-4aa9be00-fa86-11e8-94e3-5c690328dcf6.PNG)
 
 3. When users access to a game, user are given a random start position.
