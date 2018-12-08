@@ -22,5 +22,3 @@ _And **this is why we call it "simulation game of prevent accident".**_
 
 ### Fourth  
 >It is so fun!  
-
-<hr/>
