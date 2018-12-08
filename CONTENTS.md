@@ -73,6 +73,9 @@ _(If you try to force it, the server will **block it.**)_
 
 ![stop](https://user-images.githubusercontent.com/34884287/49660389-cf4a0b80-fa89-11e8-9293-b1b3bc7cd759.PNG)
 
+![ezgif com-video-to-gif](https://user-images.githubusercontent.com/44078732/49686158-d299d180-fb33-11e8-85a5-e63b9054be08.gif)  
+
+
 5. When user enter at END point, user can know user's rank.
 
 ![end](https://user-images.githubusercontent.com/34884287/49660580-467f9f80-fa8a-11e8-87b0-75a7459b8276.PNG)
