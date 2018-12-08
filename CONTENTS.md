@@ -57,7 +57,7 @@ _(If you try to force it, the server will **block it.**)_
 
 2. If user is **full** (max user=8). User can't access.
 
-![full](https://user-images.githubusercontent.com/34884287/49658831-4aa9be00-fa86-11e8-94e3-5c690328dcf6.PNG)
+<img width="600" alt="default" src="https://user-images.githubusercontent.com/34884287/49658831-4aa9be00-fa86-11e8-94e3-5c690328dcf6.PNG"> 
 
 3. When users access to a game, user are given a random start position.
 
@@ -75,7 +75,7 @@ _(If you try to force it, the server will **block it.**)_
    Press **UpArrow** key to up speed.  
    Press **DownArrow** key to down speed.  
 
-![start](https://user-images.githubusercontent.com/34884287/49659065-bbe97100-fa86-11e8-821f-91ba0aeb2e19.PNG)
+<img width="600" alt="default" src="https://user-images.githubusercontent.com/34884287/49659065-bbe97100-fa86-11e8-821f-91ba0aeb2e19.PNG"> 
 
 4. Users should quickly go to the **END** point.
 
@@ -90,5 +90,5 @@ _(If you try to force it, the server will **block it.**)_
 
 5. When user enter at END point, user can know user's rank.
 
-![end](https://user-images.githubusercontent.com/34884287/49660580-467f9f80-fa8a-11e8-87b0-75a7459b8276.PNG)
+<img width="600" alt="default" src="https://user-images.githubusercontent.com/34884287/49660580-467f9f80-fa8a-11e8-87b0-75a7459b8276.PNG"> 
 
