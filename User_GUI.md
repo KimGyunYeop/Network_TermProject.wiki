@@ -11,7 +11,7 @@ We set the camera to look only at the user's perimeter for realism.
   <ol>
 <li>Handle</li>       
 <ul>
-
+![ezgif com-video-to-gif](https://user-images.githubusercontent.com/44078732/49684869-3238b280-fb1d-11e8-8c1e-bb268736ed1c.gif)  
 The handle is GUI that allows the client to navigate confusingly.  
 <li>Image Script</li>
 <li>Handler Script</li> 
