@@ -12,10 +12,10 @@
 |NAME|ROLES|
 |:------------:|:-----------------------------|
 |Kim Gyun Yop|prevent Algorithm ,Socket programming|
-|Choi Hyun Ji|GUI DESIGN , car programming|
-|Lee You Jeong|GUI DESIGN, CLASS programming|
-|Go Gwang Cheon|Thread programming|
-|Kim Yu Jin|GUI , ServerCar implement|
+|Choi Hyun Ji|GUI DESIGN , car programming, serverCar programming|
+|Lee You Jeong|GUI DESIGN|
+|Go Gwang Cheon|minimap programming|
+|Kim Yu Jin|make ppt|
 
 ## HISTORY OF PROJECT
 |DATE|ACTIVE|
