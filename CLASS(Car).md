@@ -8,7 +8,7 @@ double car_location_x,car_location_y;
 
 ## **FUNCTION**
 * if client press up button than car speed is up
-* if client press down button than car speed is down
+* if client press down or space button than car speed is down
 * if client press left or right button than car can turn direction
 * always changes car location by car direction and speed
 * always uses CLASS(Prevent)'s function for preventing accident
