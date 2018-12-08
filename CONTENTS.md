@@ -69,9 +69,9 @@ _(If you try to force it, the server will **block it.**)_
 
    Press **D** key to go right.
 
-   Press **space** key to break.
+   Press **space** key to break.  
 
-**And**  
+   **And**  
    Press **UpArrow** key to up speed.  
    Press **DownArrow** key to down speed.  
 
