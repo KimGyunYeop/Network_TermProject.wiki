@@ -71,6 +71,10 @@ _(If you try to force it, the server will **block it.**)_
 
    Press **space** key to break.
 
+**And**
+   Press **UpArrow** key to up speed.
+   Press **DownArrow** key to down speed.
+
 ![start](https://user-images.githubusercontent.com/34884287/49659065-bbe97100-fa86-11e8-821f-91ba0aeb2e19.PNG)
 
 4. Users should quickly go to the **END** point.
