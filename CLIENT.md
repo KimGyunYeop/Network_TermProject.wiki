@@ -18,7 +18,7 @@ car_speed, car_direction
 car_number(client_number)
 
 ex)  
-<img width="400" height="220" src="https://user-images.githubusercontent.com/44080708/47727475-ca7e8480-dc9f-11e8-824a-e5e27264c051.png">
+<img width="400" height="220" src="https://user-images.githubusercontent.com/44080708/49684121-a28e0680-fb12-11e8-955f-3c4a04ea9f82.png">
 
 ## **REQUIRE FUNCTION OR CLASS**
 * CLASS(Car)
