@@ -1,5 +1,3 @@
-### This class is extends by CLASS(Car)
-
 ## **INSTANCE**
 same to CLASS(Car)
 
