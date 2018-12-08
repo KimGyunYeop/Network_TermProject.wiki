@@ -20,7 +20,8 @@ The handle is GUI that allows the client to navigate confusingly.
 
 <li>Handler Script</li> 
 
-```        if (Input.GetKey(KeyCode.A))
+```      
+  if (Input.GetKey(KeyCode.A))
         {
             if (transform.rotation.z < 0.90f)
             {
@@ -41,7 +42,8 @@ The handle is GUI that allows the client to navigate confusingly.
                 else
                     this.transform.Rotate(0, 0, 2.5f);
             }
-        }```
+        }
+```
 </ul>
 </ol>
 
