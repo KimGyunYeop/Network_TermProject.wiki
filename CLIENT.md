@@ -35,7 +35,8 @@ ex)
 
 
  **2. Send individual car data.**  
-  `sw.WriteLine(carStat.toString()) //promise sequence is "car_number, car_location, car_rotation, speed"`  
+  `sw.WriteLine(carStat.toString())`
+   promise sequence is "car_number, car_location, car_rotation, speed"
 
 
  **3. Receive all car data from server**  
