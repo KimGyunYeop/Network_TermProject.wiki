@@ -10,10 +10,10 @@
 ## **SOCKET**
 ### **RECEIVE**
 **ALL CARS INFO (0~7)**  
-otherCar_number  
-otherCar_location  
-otherCar_speed, otherCar_direction   
-(otherCar include other clientCar and serverCar)  
+>otherCar_number  
+>otherCar_location  
+>otherCar_speed, otherCar_direction   
+>(otherCar include other clientCar and serverCar)  
 
 ### **SEND**
 **ONLY INDIVIDUAL**  
