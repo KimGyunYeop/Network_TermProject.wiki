@@ -15,5 +15,5 @@
 * [ServerCar](https://github.com/KimGyunYop/Network_TermProject/wiki/CLASS(ServerCar))
 
 **GUI**
-* [User_GUI](https://github.com/KimGyunYop/Network_TermProject/wiki/User)
-* [Server_GUI](https://github.com/KimGyunYop/Network_TermProject/wiki/Server)
+* [User_GUI](https://github.com/KimGyunYop/Network_TermProject/wiki/User_GUI)
+* [Server_GUI](https://github.com/KimGyunYop/Network_TermProject/wiki/Server_GUI)
