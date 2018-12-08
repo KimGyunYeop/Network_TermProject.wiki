@@ -10,11 +10,11 @@
 ## ROLES OF EACH MEMBER
 |NAME|ROLES|
 |:------------:|:-----------------------------|
-|Kim Gyun Yop|prevent Algorithm ,Socket programming|
-|Choi Hyun Ji|GUI DESIGN , car programming, serverCar programming|
-|Lee You Jeong|make and design first scene and last scene|
-|Go Gwang Cheon|minimap programming|
-|Kim Yu Jin|make ppt|
+|Kim Gyun Yop|Prevent Algorithm ,Socket programming|
+|Choi Hyun Ji|GUI design , Car programming, ServerCar programming, Dealt socket communication|
+|Lee You Jeong|Make and Design first scene and last scene|
+|Go Gwang Cheon|Minimap programming|
+|Kim Yu Jin|Make ppt|
 
 ## HISTORY OF PROJECT
 |DATE|ACTIVE|
