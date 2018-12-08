@@ -3,12 +3,13 @@
 * Drive server car  
 * Set each car's number
 * Grading
+***
 # **SOKET**
 ## **RECEIVE**
 car_location  
 car_speed, car_direction   
 car_number(client_number)  
-***
+
 ## **SEND**
 car_location  
 car_number(client_number)  
@@ -18,7 +19,7 @@ serverCar_speed, serverCar_direction
 
 ex)  
 <img width="450" height="300" src="https://user-images.githubusercontent.com/44080708/49684107-65297900-fb12-11e8-9511-415db6933e97.png">
-
+***
 ## **REQUIRE FUNCTION OR CLASS**
 * Moving serverCar  
 * Change input data to struct of carInformation
