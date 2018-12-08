@@ -13,7 +13,7 @@
 |:------------:|:-----------------------------|
 |Kim Gyun Yop|prevent Algorithm ,Socket programming|
 |Choi Hyun Ji|GUI DESIGN , car programming, serverCar programming|
-|Lee You Jeong|GUI DESIGN, frist scene, last scene|
+|Lee You Jeong|make and design first scene and last scene|
 |Go Gwang Cheon|minimap programming|
 |Kim Yu Jin|make ppt|
 
