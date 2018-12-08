@@ -5,4 +5,5 @@ same to CLASS(Car)
 
 ## **FUNCTION**
 They move the same path repeatedly.  
-if server car crashes user car , then stop the server car
+if server car overlap other car's redRange than stop server car
+if server car overlap wall than change direction
