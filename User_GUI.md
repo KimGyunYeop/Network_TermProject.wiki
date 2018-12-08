@@ -12,7 +12,7 @@ We set the camera to look only at the user's perimeter for realism.
 <li>Handle</li>       
 <ul>
 The handle is GUI that allows the client to navigate confusingly.  
-<li>Image Script</li>
+<li>Image Script</li>  
 
 ![default](https://user-images.githubusercontent.com/44078732/49684902-9f4c4800-fb1d-11e8-8cc8-2845f49c8eca.gif)
 
