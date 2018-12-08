@@ -2,6 +2,7 @@
 * receive to car information by each client
 * drive server car  
 * set each car's number
+* grading
 
 ## **RECEIVE**
 car_location  
