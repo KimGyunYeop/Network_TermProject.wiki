@@ -2,10 +2,9 @@
 int car_location_x, car_location_y;  
 int car_speed;  
 int car_direction;  
-int[5] redRange;//(x,y,Upper side,Lower side,Height)  
-int[][5] other_car_redRange//receive by server;  
+int redRange;//predict car location of braking distance(제동거리)   
 
 ## **FUNCTION**
-* make car's redRange and return to other class
-* always check my car's redRange and other car's redRanges overlap Using Thread
-* if car ranges are overlapped than use the brake function
+* predict car location and make redRange in there  
+* always check my car's redRange and other car's redRanges overlap  
+* if redRange is contect wall or other car's redRange than press brake button and make can't use front button of CLASS(Car)
