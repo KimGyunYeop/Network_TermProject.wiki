@@ -13,6 +13,8 @@ But there are many "constraints".
 
 ### 1. We have **Three car**.  
 
+![truck_blue](https://user-images.githubusercontent.com/44078732/49686403-6a4cef00-fb37-11e8-9c0e-ed8b39cbc503.png)  
+
 * ___Server car___ : It is operated by server. It acts like an obstacle, it keeps moving only in a fixed part.  
 
 ![sportscar](https://user-images.githubusercontent.com/44078732/49686371-bcd9db80-fb36-11e8-800f-26f628f5102a.png)  
