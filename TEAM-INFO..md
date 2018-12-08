@@ -24,6 +24,10 @@
 |10/11|1st presentation (presenter: **Go Gwang Cheon**)|
 |10/17|TA Meeting|
 |10/28|Start making the 2nd proposal wiki|
+|11/20|End to make user GUI and program|
+|11/30|End to make socket programming and server program|
+|12/08|bug fix, make final github wiki|
+|12/11|final presentation (presenter: **Kim Gyun Yop**)|
 
 ## TIMELINE
 |DATE|ACTIVE|
