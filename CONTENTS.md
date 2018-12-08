@@ -53,7 +53,7 @@ _(If you try to force it, the server will **block it.**)_
 
    If user want to know how to play game, press the **HOW TO PLAY**.
 
-<img width="600" alt="default" src="https://user-images.githubusercontent.com/34884287/49658063-74fa7c00-fa84-11e8-804a-d27e362fe1fc.PNG"> 
+   <img width="600" alt="default" src="https://user-images.githubusercontent.com/34884287/49658063-74fa7c00-fa84-11e8-804a-d27e362fe1fc.PNG"> 
 
 2. If user is **full** (max user=8). User can't access.
 
