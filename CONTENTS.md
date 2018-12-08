@@ -61,11 +61,11 @@ _(If you try to force it, the server will **block it.**)_
 
 3. When users access to a game, user are given a random start position.
 
-   Press **W** key to go up.
+   Press **W** key to go front.
 
    Press **A** key to go left.
 
-   Press **S** key to go down.
+   Press **S** key to go back.
 
    Press **D** key to go right.
 
