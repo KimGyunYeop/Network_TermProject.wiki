@@ -18,10 +18,11 @@
  >car_number(client_number)  
 
 ### **SEND**
+  **SERVER CAR DATA**
  >serverCar_location  
  >serverCar_speed, serverCar_direction  
 
-  **ALL CAR'S DATA**  
+  **ALL CLIENT'S CAR DATA**  
  >car_number(client_number)  
  >car_location  
  >car_speed, car_direction  
