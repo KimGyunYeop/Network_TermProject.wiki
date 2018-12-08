@@ -9,6 +9,7 @@
 ***
 ## **SOCKET**
 ### **RECEIVE**
+**ALL CARS INFO (0~7)**  
 car_location  
 car_speed, car_direction  
 car_number(client_number)  
@@ -18,6 +19,7 @@ otherCar_number
 (otherCar include other clientCar and serverCar)  
 
 ### **SEND**
+**ONLY INDIVIDUAL**
 car_location  
 car_speed, car_direction  
 car_number(client_number)
