@@ -12,9 +12,8 @@
 **Key Class**
 * [Car](https://github.com/KimGyunYop/Network_TermProject/wiki/CLASS(Car))
 * [Prevent](https://github.com/KimGyunYop/Network_TermProject/wiki/CLASS(Prevent))
-* [User_Gui](https://github.com/KimGyunYop/Network_TermProject/wiki/CLASS(User_Gui))
 * [ServerCar](https://github.com/KimGyunYop/Network_TermProject/wiki/CLASS(ServerCar))
 
-**Component**
-* [User](https://github.com/KimGyunYop/Network_TermProject/wiki/User)
-* [Server](https://github.com/KimGyunYop/Network_TermProject/wiki/Server)
+**GUI**
+* [User_GUI](https://github.com/KimGyunYop/Network_TermProject/wiki/User)
+* [Server_GUI](https://github.com/KimGyunYop/Network_TermProject/wiki/Server)
