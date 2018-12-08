@@ -4,6 +4,12 @@
 * Set each car's number
 * Grading
 ***
+## **REQUIRE FUNCTION OR CLASS**
+* Moving serverCar  
+* Change input data to struct of carInformation
+* MultiThreading
+* Syncronize carNumber
+***
 ## **SOKET**
 ### **RECEIVE**
 car_location  
@@ -20,8 +26,3 @@ serverCar_speed, serverCar_direction
 ex)  
 <img width="450" height="300" src="https://user-images.githubusercontent.com/44080708/49684107-65297900-fb12-11e8-9511-415db6933e97.png">
 ***
-## **REQUIRE FUNCTION OR CLASS**
-* Moving serverCar  
-* Change input data to struct of carInformation
-* MultiThreading
-* Syncronize carNumber
