@@ -13,17 +13,13 @@ But there are many "constraints".
 
 ### 1. We have **Three car**.  
 
-![truck_blue](https://user-images.githubusercontent.com/44078732/49686403-6a4cef00-fb37-11e8-9c0e-ed8b39cbc503.png)  
-
+![truck_blue](width = 200, https://user-images.githubusercontent.com/44078732/49686403-6a4cef00-fb37-11e8-9c0e-ed8b39cbc503.png)
 * ___Server car___ : It is operated by server. It acts like an obstacle, it keeps moving only in a fixed part.  
 
-![sportscar](https://user-images.githubusercontent.com/44078732/49686371-bcd9db80-fb36-11e8-800f-26f628f5102a.png)  
-
+![sportscar](https://user-images.githubusercontent.com/44078732/49686371-bcd9db80-fb36-11e8-800f-26f628f5102a.png)
 * ___Client car___ : It is operated by client. But the movement is free and can be a winner.  
 
 ![othercar](https://user-images.githubusercontent.com/44078732/49686360-9156f100-fb36-11e8-8fc3-56079344e21d.png)
-
-
 * ___Other client car___ : It is operated by another client. It acts like an obstacle, too. 
 But the movement is hard to predict.
 
