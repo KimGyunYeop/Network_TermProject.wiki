@@ -2,9 +2,9 @@
 ## **Main Camera Object**
 <ul>
 <li>Camera_</li>     
-We set the camera to look only at the user's perimeter for realism.    
-<img src="https://user-images.githubusercontent.com/36481781/49683501-6bffbe00-fb09-11e8-9365-02f4532dae59.png">
+We set the camera to look only at the user's perimeter for realism.   
 </ul>
+<img width="640" alt="default" src="https://user-images.githubusercontent.com/44078732/49684581-ef74db80-fb18-11e8-8bac-09e6bb1e84ed.png">  
 
 
 ## **Canvas**
