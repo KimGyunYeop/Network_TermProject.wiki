@@ -5,12 +5,12 @@
 
 ## **RECEIVE**
 car_location  
-car_speed, car_direction
-car_number(client_number)
-otherCar_location
-otherCar_speed, otherCar_direction
-otherCar_number
-(otherCar include other clientCar and serverCar)
+car_speed, car_direction  
+car_number(client_number)  
+otherCar_location  
+otherCar_speed, otherCar_direction  
+otherCar_number  
+(otherCar include other clientCar and serverCar)  
 
 ## **SEND**
 car_location  
