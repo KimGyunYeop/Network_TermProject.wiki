@@ -9,7 +9,7 @@
 ***
 ## **SOCKET**
 ### **RECEIVE**  
-  **ALL CARS INFO (0~7)**  
+  **ALL CAR'S DATA (0~7)**  
  >otherCar_number  
  >otherCar_location  
  >otherCar_speed, otherCar_direction   
