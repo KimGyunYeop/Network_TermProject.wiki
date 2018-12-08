@@ -4,7 +4,7 @@
 <li>Camera_</li>     
 We set the camera to look only at the user's perimeter for realism.   
 </ul>
-<img width="640" alt="default" src="https://user-images.githubusercontent.com/44078732/49684581-ef74db80-fb18-11e8-8bac-09e6bb1e84ed.png">  
+<img width="500" alt="default" src="https://user-images.githubusercontent.com/44078732/49684581-ef74db80-fb18-11e8-8bac-09e6bb1e84ed.png">  
 
 
 ## **Canvas**
