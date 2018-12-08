@@ -9,7 +9,6 @@
 ***
 ## **SOCKET**
 ### **RECEIVE**  
-========================================
   **ALL CARS INFO (0~7)**  
  >otherCar_number  
  >otherCar_location  
@@ -18,7 +17,6 @@
 
 
 ### **SEND**  
-----------------------------------------
   **ONLY INDIVIDUAL**  
  >car_number(client_number)
  >car_location  
@@ -29,7 +27,6 @@ ex)
 
 
 ### **PROTOCOL**  
-----------------------------------------------
  **1. Receive Enter allow string.**  
  `String.Equals(CanGoString, "Sorry")`  
   This means client can't enter.  
