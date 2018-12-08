@@ -20,7 +20,7 @@ ex)
 <img width="450" height="300" src="https://user-images.githubusercontent.com/44080708/49684107-65297900-fb12-11e8-9511-415db6933e97.png">
 
 ## **REQUIRE FUNCTION OR CLASS**
-* moving serverCar  
-* change input data to struct of carInformation
-* multiThreading
-* syncronize carNumber
+* Get data of serverCar  
+* Change input data to struct of carInformation
+* MultiThreading
+* Syncronize carNumber
