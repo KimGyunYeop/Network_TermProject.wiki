@@ -4,13 +4,13 @@
 * Set each car's number
 * Grading
 ***
-# **SOKET**
-## **RECEIVE**
+## **SOKET**
+# **RECEIVE**
 car_location  
 car_speed, car_direction   
 car_number(client_number)  
 
-## **SEND**
+# **SEND**
 car_location  
 car_number(client_number)  
 car_speed, car_direction  
