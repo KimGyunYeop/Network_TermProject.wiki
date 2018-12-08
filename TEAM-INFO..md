@@ -1,4 +1,3 @@
-### **TEAM: POWER RANGERS**
 ## MEMBER INFO.
 |ID|NAME|E-mail address|
 |:---------:|:------------:|:------------------------------|
