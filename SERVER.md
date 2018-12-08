@@ -12,18 +12,18 @@
 ***
 ## **SOKET**
 ### **RECEIVE**  
-  **EACH CLIENT'S DATA**
+  **EACH CLIENT'S DATA**  
  >car_location  
  >car_speed, car_direction   
  >car_number(client_number)  
 
 ### **SEND**
-  **ALL CAR'S DATA**
+ >serverCar_location  
+ >serverCar_speed, serverCar_direction  
+  **ALL CAR'S DATA**  
  >car_number(client_number)  
  >car_location  
  >car_speed, car_direction  
- >serverCar_location  
- >serverCar_speed, serverCar_direction  
 
 ex)  
 <img width="450" height="300" src="https://user-images.githubusercontent.com/44080708/49684107-65297900-fb12-11e8-9511-415db6933e97.png">
