@@ -1,14 +1,14 @@
 ## **WHAT DOES THIS DO?**
-* receive to car information by each client
-* drive server car  
-* set each car's number
-* grading
-
+* Receive to car information by each client
+* Drive server car  
+* Set each car's number
+* Grading
+# **SOKET**
 ## **RECEIVE**
 car_location  
 car_speed, car_direction   
 car_number(client_number)  
-
+***
 ## **SEND**
 car_location  
 car_number(client_number)  
