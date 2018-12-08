@@ -1,7 +1,5 @@
-# <h1> User Side
 
-
-1. ###  Main Camera Object
+#Main Camera Object
 <ul>
 <li>Camera_</li>       
 <img src="https://user-images.githubusercontent.com/36481781/49683433-5e960400-fb08-11e8-8a98-d46296b15032.png">   
@@ -10,7 +8,7 @@
 </ul>
 
 
-2. ###  Canvas
+# Canvas
   <ol>
 <li>Handle</li>       
 <ul>
@@ -20,4 +18,4 @@
 </ul>
 </ol>
 
-3. ###   MiniMap
+# MiniMap
