@@ -11,7 +11,7 @@
 |NAME|ROLES|
 |:------------:|:-----------------------------|
 |Kim Gyun Yop|Prevent Algorithm ,Socket programming|
-|Choi Hyun Ji|GUI design , Car programming, ServerCar programming, Dealt socket communication|
+|Choi Hyun Ji|GUI(Map) design , Car programming, ServerCar programming, Dealt socket communication|
 |Lee You Jeong|Make and Design first scene and last scene|
 |Go Gwang Cheon|Minimap programming|
 |Kim Yu Jin|Make ppt|
