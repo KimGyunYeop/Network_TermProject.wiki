@@ -20,7 +20,28 @@ The handle is GUI that allows the client to navigate confusingly.
 
 <li>Handler Script</li> 
 
-```sd```
+```        if (Input.GetKey(KeyCode.A))
+        {
+            if (transform.rotation.z < 0.90f)
+            {
+                this.transform.Rotate(0, 0, 1f); }
+            //회전
+        }
+        else if (Input.GetKey(KeyCode.D))
+        {
+            if (transform.rotation.z >= -0.90f)
+                transform.Rotate(0, 0, -1f);//회전
+        }
+        else
+        {
+            if (this.transform.rotation.z != 0)
+            {
+                if (this.transform.rotation.z > 0)
+                    this.transform.Rotate(0, 0, -2.5f);
+                else
+                    this.transform.Rotate(0, 0, 2.5f);
+            }
+        }```
 
 <img src="https://user-images.githubusercontent.com/36481781/49683560-89815780-fb0a-11e8-8e98-9a4d3a6ed3a1.png">
 </ul>
