@@ -1,17 +1,20 @@
 ## **What does this do?**
 * drive the car and make this car's location
-* send car's information to server
-* make difference GUI each client
+* send car's information to server  
+* receive carInfo by server and print other car
 
 ## **RECEIVE**
 car_location  
-car_redRange  
+car_speed, car_direction
 car_number(client_number)
+otherCar_location
+otherCar_speed, otherCar_direction
+otherCar_number
+(otherCar include other clientCar and serverCar)
 
 ## **SEND**
 car_location  
 car_speed, car_direction  
-car_redRange  
 car_number(client_number)
 
 ex)  
@@ -19,6 +22,4 @@ ex)
 
 ## **REQUIRE FUNCTION OR CLASS**
 * CLASS(Car)
-* CLASS(Map)
 * CLASS(Prevent)
-* CLASS(User_Gui)
