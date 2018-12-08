@@ -27,14 +27,14 @@
 |11/30|End to make socket programming and server program|
 |12/08|bug fix, make final github wiki|
 |12/11|final presentation (presenter: **Kim Gyun Yop**)|
-
-## TIMELINE
-|DATE|ACTIVE|
-|:---------:|:----------------------------------------|
 |11/01~11/05|Exercise about socket and Unity|
 |11/02|1st Meeting|
-|11/05|Start coding|
-|11/14|2nd Meeting|
-|12/06|Finish coding|
-|12/06~12/13|Prepare Presentation|
-|12/13|Final Presentation (presenter: **Kim Gyun Yop**)|
+|11/04|Start coding|
+|11/15|2nd Meeting(About overall feature)|
+|11/15~11/20|Make map|
+|11/20|3rd Meeting|
+|11/29|4th Meeting(About socket programming)|
+|12/04|5th Meeting|
+|12/08|Finish coding|
+|12/08~12/11|Prepare Presentation & Bug fix|
+|12/11|Final Presentation (presenter: **Kim Gyun Yop**)|
