@@ -8,7 +8,8 @@
 * CLASS(Prevent)
 ***
 ## **SOCKET**
-### **RECEIVE**
+### **RECEIVE**  
+------------------------------------
   **ALL CARS INFO (0~7)**  
  >otherCar_number  
  >otherCar_location  
@@ -16,7 +17,8 @@
  >(otherCar include other clientCar and serverCar)  
 
 
-### **SEND**
+### **SEND**  
+----------------------------------------
   **ONLY INDIVIDUAL**  
  >car_number(client_number)
  >car_location  
@@ -26,7 +28,8 @@ ex)
 <img width="400" height="220" src="https://user-images.githubusercontent.com/44080708/49684121-a28e0680-fb12-11e8-955f-3c4a04ea9f82.png">
 
 
-### **PROTOCOL**
+### **PROTOCOL**  
+----------------------------------------------
  **1. Receive Enter allow string.**  
  `String.Equals(CanGoString, "Sorry")`  
   This means client can't enter.  
