@@ -16,8 +16,10 @@ But there are many "constraints".
 <img width="40" alt="default" src="https://user-images.githubusercontent.com/44078732/49688605-143c7380-fb58-11e8-9ea7-9098dc447d1f.png">  
 
 * ___Server car___ : It is operated by server. It acts like an obstacle, it keeps moving only in a fixed part.  
+
 <img width="40" alt="default" src="https://user-images.githubusercontent.com/44078732/49686371-bcd9db80-fb36-11e8-800f-26f628f5102a.png">  
 * ___Client car___ : It is operated by client. But the movement is free and can be a winner.  
+ 
 <img width="40" alt="default" src="https://user-images.githubusercontent.com/44078732/49686360-9156f100-fb36-11e8-8fc3-56079344e21d.png">  
 * ___Other client car___ : It is operated by another client. It acts like an obstacle, too. 
 But the movement is hard to predict.
