@@ -32,9 +32,15 @@ ex)
   This means client can't enter.  
  `String.Equals(CanGoString, "Start")`  
   This means client can enter.  
+
+
  2. Send individual car data.  
   `sw.WriteLine(carStat.toString()) //promise sequence is "car_number, car_location, car_rotation, speed"`  
+
+
  3. Receive all car data from server  
      ->Read server's cars first before read client's cars.  
+
+
  4. If client enter end, receive "End" and read grade from server.  
 ***
