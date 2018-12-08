@@ -1,5 +1,4 @@
-***
-## **What does this do?**
+## **WHAT DOES THIS DO?**
 * drive the car and make this car's location
 * send car's information to server  
 * receive carInfo by server and print other car
