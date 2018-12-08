@@ -5,6 +5,8 @@
 * Grading
 ***
 ## **REQUIRE FUNCTION OR CLASS**
+* CLASS(ServerCar)
+* CLASS(Prevent)
 * Moving serverCar  
 * Change input data to struct of carInformation
 * MultiThreading
