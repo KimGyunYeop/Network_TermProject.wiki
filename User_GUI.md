@@ -48,3 +48,14 @@ The handle is GUI that allows the client to navigate confusingly.
 </ol>
 
 ## **MiniMap**
+   
+<img width="500" src="https://user-images.githubusercontent.com/36481781/49699795-e9662400-fc18-11e8-871b-8544659220f9.png">
+   
+
+Render Texture
+<ul> 
+<li>In camera object, attach the render texture to this object</li>
+<li>In Canvas, you add Raw Image and Boarder(doesn't have a texture)</li>
+</ul>
+
+
