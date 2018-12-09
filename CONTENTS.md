@@ -83,9 +83,7 @@ _(If you try to force it, the server will **block it.**)_
 
    But, when driving, users car stops if its braking distance overlaps with a wall or another car.
 
-   ![stop](https://user-images.githubusercontent.com/34884287/49660389-cf4a0b80-fa89-11e8-9293-b1b3bc7cd759.PNG)
-
-   ![ezgif com-video-to-gif](https://user-images.githubusercontent.com/44078732/49686158-d299d180-fb33-11e8-85a5-e63b9054be08.gif)  
+   ![ezgif com-video-to-gif 1](https://user-images.githubusercontent.com/44078732/49699896-6a71eb00-fc1a-11e8-94c6-90852b17823c.gif) 
 
 
 5. When user enter at END point, user can know user's rank.
