@@ -13,7 +13,7 @@
 |Kim Gyun Yop|Prevent Algorithm ,Socket programming|
 |Choi Hyun Ji|GUI(Game) design , Car and ServerCar programming, Dealt socket communication|
 |Lee You Jeong|Make and Design first scene and last scene|
-|Go Gwang Cheon|Minimap programming|
+|Go Gwang Cheon|Make Minimap|
 |Kim Yu Jin|Make ppt|
 
 ## HISTORY OF PROJECT
