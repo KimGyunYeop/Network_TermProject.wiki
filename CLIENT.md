@@ -43,5 +43,5 @@
      ->Read server's cars first before read client's cars.  
 
 
- **4. If client enter end, receive "End" and read grade from server.**    
+ **4. If client enter end,  send "End" and read grade from server.**    
 ***
