@@ -10,7 +10,6 @@
 2.  
     * If this red range overlap to other car's redRange, than program make a car to use the brakes and make client can't press 'go front' key.  
     * If this red range overlap to wall location, than same action 
-![ezgif com-video-to-gif 2](https://user-images.githubusercontent.com/44078732/47772586-7a003900-dd2a-11e8-8916-7ef9291690c0.gif)  
 
 3. After apply the brakes, red ranges are not overlap than make user can press any button
 
