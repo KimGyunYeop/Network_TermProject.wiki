@@ -1,12 +1,11 @@
 ### First 
 >Server manage location of cars, and each car expect accident and prevent(stop).  
-- If an accident will be happened, it stops. So an accident never happens.  
-
-_It is good for **reduce car accident**!_  
-_And **this is why we call it "simulation game of prevent accident".**_   
+- If an accident will be happened, it stops. So an accident never happens.   
 
 ![ezgif com-video-to-gif 2](https://user-images.githubusercontent.com/44078732/47772586-7a003900-dd2a-11e8-8916-7ef9291690c0.gif)  
 
+_It is good for **reduce car accident**!_  
+_And **this is why we call it "simulation game of prevent accident".**_  
 
 ### Second 
 >The client receives partial maps or information, not whole.  
